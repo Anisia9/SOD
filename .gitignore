@@ -10,7 +10,8 @@ __pycache__/
 .pytest_cache/
 
 # Результаты будущих этапов
-data/processed/
+data/processed/*
+!data/processed/.gitkeep
 
 # Системные файлы
 .DS_Store
