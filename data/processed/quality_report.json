@@ -1,0 +1,14 @@
+{
+  "input_rows": 1091,
+  "output_rows": 1090,
+  "exact_duplicates": 0,
+  "id_unique": true,
+  "listings_without_reviews": 215,
+  "long_term": 38,
+  "inactive": 57,
+  "median_price_by_room_type": {
+    "Entire home/apt": 100.0,
+    "Private room": 54.0,
+    "Shared room": 40.0
+  }
+}

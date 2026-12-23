@@ -1,10 +1,11 @@
 FROM python:3.12-slim
 
-WORKDIR /workspace
+WORKDIR /app
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-EXPOSE 8888 5000
+# копируем только код; data/ подключается через volume, .env не копируется
+COPY src/ src/
 
-CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
+CMD ["python", "src/clean.py"]
