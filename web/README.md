@@ -149,6 +149,14 @@ docker compose up --build
 
 Откройте http://localhost:5000
 
+Если появляется ошибка `address already in use` на порту 5000: на macOS этот порт занимает «Приёмник AirPlay» (проверить: `lsof -i :5000`, процесс `ControlCe`). Тогда можно выключить его в Системных настройках → Основные → AirDrop и Handoff или запустить контейнер на другом порту, не меняя файлы шаблона:
+
+```bash
+docker compose run --rm -p 5001:5000 web
+```
+
+и открыть http://localhost:5001. Я проверяла Docker-запуск именно так.
+
 Compose подключает папку:
 
 ```yaml
